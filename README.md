@@ -79,10 +79,10 @@ src/
 ````
 
 ## ▶️ Como Executar o Projeto
-1️⃣ Clone o repositório: git clone https://github.com/seu-usuario/seu-repositorio.git
+1️⃣ Clone o repositório
 
-2️⃣ Acesse a pasta: cd web-store-app
+2️⃣ Acesse a pasta
 
-3️⃣ Instale as dependências: npm install
+3️⃣ Instale as dependências
 
-4️⃣ Execute o projeto: npm run dev
+4️⃣ Execute o projeto
